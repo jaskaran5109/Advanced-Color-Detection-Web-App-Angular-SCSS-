@@ -1,0 +1,32 @@
+.app {
+  display: grid;
+  place-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #0f172a;
+  min-height: 100vh;
+  color: white;
+}
+
+video {
+  display: none;
+}
+
+canvas {
+  border-radius: 12px;
+  cursor: crosshair;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.color-panel {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  .preview {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    border: 2px solid white;
+  }
+}
